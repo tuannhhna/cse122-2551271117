@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+}
+.banner{
+    background: linear-gradient(160deg,#C9A227,#A8861B);
+    width: 780px;
+    max-width: 820px;
+    color: #FFFFFF;
+    padding: 28px 36px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.4);
+    overflow: hidden;
+}
+h1{
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 26px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.anh-noi{
+    width: 260px;
+    border: 3px solid rgba(255,255,255,0.85);
+    float: right;
+    margin: 0 0 14px 18px;
+    border-radius: 4px;
+}
+p{
+    text-align: justify;
+    line-height: 1.5;
+}
+@media screen and (max-width: 600px){
+    .banner{
+        width: 100%;
+        padding: 20px;
+    }
+    .anh-noi{
+        width: 90%;
+        float: none;
+    }
+}
