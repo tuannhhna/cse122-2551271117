@@ -16,9 +16,10 @@ body{
 h1{
     background-color: #FFD9E6;
     font-size: 26px;
+    font-weight: bold;
     color:#D40000;
     line-height: 1.7;
-    padding: 6px 0;
+    padding: 1px 0;
     margin: 0 0 20px;
 }
 .kho-xanh{
