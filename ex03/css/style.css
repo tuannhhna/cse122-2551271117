@@ -17,7 +17,8 @@ body{
 h1{
     text-align: center;
     margin: 0;
-    color:#0b3d5c
+    color:#0b3d5c;
+    font-weight: bold;
 }
 .sapo{
     background-color: #0b3d5c;
@@ -49,7 +50,7 @@ p.than-bai::first-letter{
 @media screen and (max-width: 600px){
     .bai-viet{
         width: 90%;
-        padding :20px
+        padding :20px;
     }
     .anh-noi{
         width: 90%;
