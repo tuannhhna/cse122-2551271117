@@ -1,0 +1,132 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+}
+.the-cv{
+    width: 860px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.4);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.cot-trai{
+    background: linear-gradient(180deg, #1565C0,#0d3f7a);
+    color: #FFFFFF;
+    padding: 20px 20px;
+    
+}
+.avatar{
+    text-align: center;
+    width:110px;
+    height: 110px;
+    color: #1565C0;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0px auto;
+}
+.thong-tin1{
+    text-align: center;
+}
+.thong-tin1 h2{
+    text-align: center;
+    margin-bottom: 3px;
+}
+.thong-tin2{
+    text-align: left;
+    margin-top: 30px;
+    line-height: 0.5;
+}
+.cot-phai{
+    padding: 5px 25px;
+    padding-bottom: 50px;
+}
+.cot-phai h3{
+    color: #1565C0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #e3ebf5;
+}
+.ky-nang span{
+    background-color: #e3F0FF;
+    color:#0d3f7a;
+    border-radius: 20px;
+    padding: 4px 10px;
+    margin-right: 3px;
+    font-size: 16px;
+}
+.lien-ket a {
+    color: #1565C0;
+    
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .the-cv {
+        width: 100%;
+        grid-template-columns: 240px 1fr;
+    }
+
+    .cot-trai {
+        padding: 20px 15px;
+    }
+
+    .cot-phai {
+        padding: 5px 20px 30px;
+    }
+
+    .ky-nang span {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        display: block;
+        padding: 15px;
+        min-height: 100vh;
+    }
+
+    .the-cv {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        padding: 25px 20px;
+    }
+
+    .cot-phai {
+        padding: 10px 20px 30px;
+    }
+
+    .avatar {
+        width: 90px;
+        height: 90px;
+        font-size: 32px;
+    }
+
+    .thong-tin2 {
+        margin-top: 20px;
+        line-height: 1.5;
+    }
+
+    .ky-nang span {
+        display: inline-block;
+        margin-bottom: 8px;
+        font-size: 13px;
+    }
+}

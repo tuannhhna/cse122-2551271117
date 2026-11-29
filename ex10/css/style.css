@@ -1,0 +1,147 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+.the-form {
+    width: 660px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 18px 25px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+form {
+    padding: 22px 25px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #111827;
+    background-color: #FFFFFF;
+}
+
+input, select {
+    height: 36px;
+}
+
+.nhap-noi-dung {
+    margin-top: 16px;
+}
+
+textarea {
+    height: 82px;
+    resize: vertical;
+    font-size: 14px;
+}
+
+.dong-y {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 17px 0;
+}
+
+.dong-y input {
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+.dong-y label {
+    width: auto;
+    margin: 0;
+    font-weight: normal;
+    line-height: 18px;
+}
+
+.cac-nut {
+    display: flex;
+    gap: 9px;
+}
+
+button {
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.nut-gui:hover {
+    background-color: #115e59;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.nut-nhap-lai:hover {
+    background-color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+    .the-form {
+        width: 95%;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .dong-y input {
+        margin-left: 0;
+    }
+}
