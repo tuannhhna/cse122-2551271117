@@ -8,7 +8,7 @@ body {
     align-items: center;
 }
 
-main {
+.khung-mon-an {
     width: 1000px;
     max-width: 95%;
 }
