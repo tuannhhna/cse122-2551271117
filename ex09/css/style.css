@@ -72,7 +72,7 @@ body{
 @media screen and (max-width: 768px) {
     body {
         padding: 20px;
-        box-sizing: border-box;
+        box-sizing: border-box; /* dùng để tính padding và border vào kích thước phần tử */
     }
 
     .the-cv {

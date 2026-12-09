@@ -1,5 +1,5 @@
 body {
-    margin: 0;
+    margin: 0; 
     padding: 15px;
     font-family: Arial, sans-serif;
     font-size: 13px;
@@ -83,7 +83,7 @@ body {
 
 .bai-viet {
     display: flex;
-    position: relative;
+    position: relative; /* định vị tương đối cho phần tử con bên trong */
     justify-content: space-between;
     gap: 25px;
     padding-top: 10px;
@@ -91,7 +91,7 @@ body {
     border-bottom: 1.5px dotted #c0d7ee;
 }
 .bai-viet > p {
-    position: absolute;
+    position: absolute; /* định vị tuyệt đối */
     right: 0;
     bottom: 3px;
     margin: 0;
@@ -124,7 +124,7 @@ body {
 .bai-viet img {
     width: 140px;
     height: auto;
-    object-fit: cover;
+    object-fit: cover; /* giữ tỉ lệ ảnh */
     border-radius: 5px;
 }
 
@@ -148,7 +148,7 @@ body {
 
     .sidebar ul {
         display: flex;
-        flex-wrap: wrap;
+        flex-wrap: wrap; /* cho phép các phần tử con xuống dòng nếu không đủ chỗ */
         gap: 10px;
     }
 
@@ -157,8 +157,8 @@ body {
     }
 
     .noi-dung-chinh {
-        grid-column: 1;
-        grid-row: 3;
+        grid-column: 1; 
+        grid-row: 3; 
         padding: 10px;
     }
 
