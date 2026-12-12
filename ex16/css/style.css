@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: grid;
+    place-items: center;
+    background: #f3f4f6;
+    color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: min(100%, 600px);
+}
+
+.ung-dung {
+    overflow: hidden;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    padding: 18px 24px;
+    background: #6d28d9;
+    color: #fff;
+}
+
+header h1 {
+    margin: 0 0 5px;
+    font-size: 22px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font: inherit;
+}
+
+button {
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.nut-them {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background: #6d28d9;
+    color: #fff;
+}
+
+.danh-sach {
+    margin: 0;
+    padding: 6px 24px 0;
+    list-style: none;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px dashed #ede9fe;
+}
+
+.nhan-viec {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 12px 0;
+    cursor: pointer;
+}
+
+.o-kiem {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    appearance: none;
+    border: 1px solid #a78bfa;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.done .o-kiem {
+    border-color: #6d28d9;
+    background: #6d28d9;
+}
+
+.ten-viec {
+    overflow-wrap: anywhere;
+}
+
+.done .ten-viec {
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.nut-xoa {
+    padding: 5px 12px;
+    border-radius: 6px;
+    background: #fde2e2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+.chan-trang {
+    padding: 20px 24px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+input:focus-visible,button:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+}

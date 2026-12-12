@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 17 – Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <form class="the-dk" id="form-dk" novalidate>
+            <h1>Đăng ký tài khoản</h1>
+            <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+            <!-- aria-describedby liên kết từng ô nhập với thông báo ngay bên dưới. -->
+            <div class="truong">
+                <label for="ho-ten">Họ và tên</label>
+                <input type="text" id="ho-ten" name="ho-ten" autocomplete="name" aria-describedby="tb-ho-ten" required>
+                <div class="tb" id="tb-ho-ten"></div>
+            </div>
+
+            <div class="truong">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" aria-describedby="tb-email" required>
+                <div class="tb" id="tb-email"></div>
+            </div>
+
+            <div class="truong">
+                <label for="mat-khau">Mật khẩu</label>
+                <input type="password" id="mat-khau" name="mat-khau" autocomplete="new-password" aria-describedby="tb-mat-khau" required>
+                <div class="tb" id="tb-mat-khau"></div>
+            </div>
+
+            <div class="truong">
+                <label for="xac-nhan">Xác nhận mật khẩu</label>
+                <input type="password" id="xac-nhan" name="xac-nhan" autocomplete="new-password" aria-describedby="tb-xac-nhan" required>
+                <div class="tb" id="tb-xac-nhan"></div>
+            </div>
+
+            <button type="submit">Đăng ký</button>
+            <p class="thong-bao-chung" id="thong-bao-chung"></p>
+        </form>
+    </main>
+</body>
+</html>

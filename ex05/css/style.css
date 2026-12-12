@@ -21,9 +21,7 @@
 
 h1 {
     color: #C2185B;
-    font-size: 26px;
-    text-align: right;
-    margin: 0 40px 22px;
+    text-align: center;
 }
 
 .nhan-muc {
@@ -55,9 +53,6 @@ h1 {
     text-align: right;
     margin-top: 18px;
     font-size: 13px;
-}
-
-.ban-quyen a {
     color: #0000EE;
     text-decoration: underline;
 }

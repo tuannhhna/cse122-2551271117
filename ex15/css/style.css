@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef1f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+    width: 100%;
+    max-width: 320px;
+    padding: 16px;
+    border-radius: 16px;
+    background: #111827;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    min-height: 80px;
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: #022c22;
+    color: #4ade80;
+    font-family: Consolas, monospace;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+    min-height: 18px;
+    font-size: 14px;
+    opacity: 0.75;
+}
+
+.ket-qua {
+    display: block;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.ban-phim button {
+    min-height: 42px;
+    padding: 6px;
+    border: 0;
+    border-radius: 8px;
+    background: #25313f;
+    color: #e5e7eb;
+    font: inherit;
+    cursor: pointer;
+}
+
+.ban-phim button:hover {
+    filter: brightness(1.15);
+}
+
+.ban-phim button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.ban-phim .nut-phep-tinh {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.ban-phim .nut-xoa {
+    background: #dc2626;
+    color: #fff;
+}
+
+.ban-phim .nut-bang {
+    background: #16a34a;
+    color: #fff;
+}
+
+.nut-khong {
+    grid-column: span 2;
+}

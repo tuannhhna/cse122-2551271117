@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    display: grid;
+    place-items: center;
+    background: #fff7ed;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: min(100%, 560px);
+}
+
+.the-dk {
+    padding: 24px;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 10px 26px rgba(154, 52, 18, 0.08);
+}
+
+h1 {
+    margin: 0 0 4px;
+    color: #9a3412;
+    font-size: 24px;
+}
+
+.mo-ta {
+    margin: 0 0 18px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.truong {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+}
+
+input.loi {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+input.ok {
+    border-color: #16a34a;
+}
+
+.tb,
+.thong-bao-chung {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.tb:empty,
+.thong-bao-chung:empty {
+    margin: 0;
+}
+
+.tb.loi {
+    color: #dc2626;
+}
+
+.tb.ok,
+.thong-bao-chung {
+    color: #15803d;
+}
+
+button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px;
+    border: 0;
+    border-radius: 8px;
+    background: #c2410c;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #9a3412;
+}
+
+input:focus-visible,
+button:focus-visible {
+    outline: 2px solid #9a3412;
+    outline-offset: 2px;
+}
