@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    display: grid;
+    place-items: center;
+    background: #0a0e14;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bo-loc-svg {
+    position: absolute;
+}
+
+/* Ẩn radio về mặt hiển thị và giữ khả năng chọn bằng bàn phím. */
+.an-truc-quan {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.bai-lam {
+    width: min(100%, 560px);
+}
+
+.khung-anh {
+    width: min(100%, 360px);
+    margin: 0 auto 18px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #1c2226;
+}
+
+#anh-hoa {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    transition: filter 0.3s, transform 0.3s, opacity 0.3s, box-shadow 0.3s;
+}
+
+figcaption {
+    margin-top: 12px;
+    background: linear-gradient(105deg, #bd8420, #fff3ae 50%, #cc9d35);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 24px;
+    font-style: italic;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.thanh-nut label {
+    padding: 7px 12px;
+    border-radius: 6px;
+    background: #232b30;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.thanh-nut label:hover {
+    background: #35424c;
+}
+
+/* Tô xanh nhãn nằm ngay sau radio đang được chọn. */
+.thanh-nut input:checked + label {
+    background: #0d6efd;
+}
+
+.thanh-nut input:focus-visible + label {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+/* :has() kiểm tra radio được chọn trong .bai-lam rồi định dạng ảnh. */
+.bai-lam:has(#gray:checked) #anh-hoa {
+    filter: grayscale(1);
+}
+
+.bai-lam:has(#xray:checked) #anh-hoa {
+    filter: invert(1);
+}
+
+.bai-lam:has(#invert:checked) #anh-hoa {
+    filter: grayscale(1) invert(1);
+}
+
+.bai-lam:has(#flip-h:checked) #anh-hoa {
+    transform: scaleX(-1);
+}
+
+.bai-lam:has(#flip-v:checked) #anh-hoa {
+    transform: scaleY(-1);
+}
+
+.bai-lam:has(#glow:checked) #anh-hoa {
+    filter: drop-shadow(0 0 9px #facc15);
+}
+
+.bai-lam:has(#shadow:checked) #anh-hoa {
+    box-shadow: 4px 5px 8px rgba(0, 0, 0, 0.55);
+}
+
+.bai-lam:has(#bold-shadow:checked) #anh-hoa {
+    box-shadow: 8px 9px 0 #000;
+}
+
+.bai-lam:has(#drop-shadow:checked) #anh-hoa {
+    filter: drop-shadow(7px 8px 5px rgba(0, 0, 0, 0.8));
+}
+
+.bai-lam:has(#blur:checked) #anh-hoa {
+    filter: blur(3px);
+}
+
+.bai-lam:has(#wave:checked) #anh-hoa {
+    filter: url("#song");
+}
+
+.bai-lam:has(#mask:checked) #anh-hoa {
+    mask-image: radial-gradient(ellipse, #000 35%, transparent 75%);
+}
+
+.bai-lam:has(#alpha:checked) #anh-hoa {
+    opacity: 0.4;
+}

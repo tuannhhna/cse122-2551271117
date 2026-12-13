@@ -1,0 +1,125 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --cham-gat: #ffffff;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    background: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.khung-bai {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    color: var(--chu);
+    font-size: 24px;
+}
+
+.cong-gat {
+    position: relative;
+    flex: 0 0 64px;
+    height: 32px;
+    cursor: pointer;
+}
+
+/* Ẩn ô checkbox trên giao diện và vẫn cho phép điều khiển bằng bàn phím. */
+.an-truc-quan {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.thanh-gat {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    background: var(--nhan);
+}
+
+/* Tạo chấm tròn trắng nằm trong thanh gạt. */
+.thanh-gat::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--cham-gat);
+    transition: transform 0.25s ease;
+}
+
+/* Khi bật chế độ tối, trượt chấm tròn sang phải. */
+.cong-gat input:checked + .thanh-gat::before {
+    transform: translateX(32px);
+}
+
+.cong-gat input:focus-visible + .thanh-gat {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+.the {
+    margin-bottom: 12px;
+    padding: 14px 18px;
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    background: var(--the);
+}
+
+.the h2 {
+    margin: 0 0 6px;
+    color: var(--nhan);
+    font-size: 17px;
+}
+
+.the p, footer p {
+    margin: 0;
+}
+
+footer {
+    font-size: 14px;
+}
+
+body,b.thanh-dau h1, .the, .the h2, .thanh-gat {
+    transition: background-color 0.25s ease, color 0.25s ease,
+                border-color 0.25s ease;
+}
