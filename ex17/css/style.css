@@ -1,3 +1,18 @@
+:root {
+    --bg-body: #fff7ed;
+    --bg-card: #ffffff;
+    --color-text: #1f2937;
+    --color-muted: #6b7280;
+    --color-primary: #c2410c;
+    --color-primary-dark: #9a3412;
+    --color-border-card: #fed7aa;
+    --color-border-input: #d1d5db;
+    --color-error: #dc2626;
+    --bg-error: #fef2f2;
+    --color-ok: #16a34a;
+    --color-ok-text: #15803d;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -8,8 +23,8 @@ body {
     padding: 24px 16px;
     display: grid;
     place-items: center;
-    background: #fff7ed;
-    color: #1f2937;
+    background: var(--bg-body);
+    color: var(--color-text);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -19,21 +34,21 @@ main {
 
 .the-dk {
     padding: 24px;
-    border: 1px solid #fed7aa;
+    border: 1px solid var(--color-border-card);
     border-radius: 12px;
-    background: #fff;
+    background: var(--bg-card);
     box-shadow: 0 10px 26px rgba(154, 52, 18, 0.08);
 }
 
 h1 {
     margin: 0 0 4px;
-    color: #9a3412;
+    color: var(--color-primary-dark);
     font-size: 24px;
 }
 
 .mo-ta {
     margin: 0 0 18px;
-    color: #6b7280;
+    color: var(--color-muted);
     font-size: 14px;
 }
 
@@ -51,20 +66,20 @@ label {
 input {
     width: 100%;
     padding: 10px 12px;
-    border: 2px solid #d1d5db;
+    border: 2px solid var(--color-border-input);
     border-radius: 8px;
-    background: #fff;
+    background: var(--bg-card);
     color: inherit;
     font: inherit;
 }
 
 input.loi {
-    border-color: #dc2626;
-    background: #fef2f2;
+    border-color: var(--color-error);
+    background: var(--bg-error);
 }
 
 input.ok {
-    border-color: #16a34a;
+    border-color: var(--color-ok);
 }
 
 .tb,
@@ -79,12 +94,12 @@ input.ok {
 }
 
 .tb.loi {
-    color: #dc2626;
+    color: var(--color-error);
 }
 
 .tb.ok,
 .thong-bao-chung {
-    color: #15803d;
+    color: var(--color-ok-text);
 }
 
 button {
@@ -93,18 +108,32 @@ button {
     padding: 11px;
     border: 0;
     border-radius: 8px;
-    background: #c2410c;
-    color: #fff;
+    background: var(--color-primary);
+    color: var(--bg-card);
     font: inherit;
     cursor: pointer;
 }
 
 button:hover {
-    background: #9a3412;
+    background: var(--color-primary-dark);
 }
 
 input:focus-visible,
 button:focus-visible {
-    outline: 2px solid #9a3412;
+    outline: 2px solid var(--color-primary-dark);
     outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .the-dk {
+        padding: 18px 16px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
 }

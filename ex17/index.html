@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài 17 – Đăng ký tài khoản</title>
+    <meta name="description" content="Biểu mẫu đăng ký tài khoản có kiểm tra dữ liệu hợp lệ bằng JavaScript.">
+    <title>Đăng ký tài khoản – Kiểm tra dữ liệu biểu mẫu</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main>
@@ -17,30 +17,31 @@
             <div class="truong">
                 <label for="ho-ten">Họ và tên</label>
                 <input type="text" id="ho-ten" name="ho-ten" autocomplete="name" aria-describedby="tb-ho-ten" required>
-                <div class="tb" id="tb-ho-ten"></div>
+                <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
             </div>
 
             <div class="truong">
                 <label for="email">Email</label>
                 <input type="email" id="email" name="email" autocomplete="email" aria-describedby="tb-email" required>
-                <div class="tb" id="tb-email"></div>
+                <div class="tb" id="tb-email" aria-live="polite"></div>
             </div>
 
             <div class="truong">
                 <label for="mat-khau">Mật khẩu</label>
                 <input type="password" id="mat-khau" name="mat-khau" autocomplete="new-password" aria-describedby="tb-mat-khau" required>
-                <div class="tb" id="tb-mat-khau"></div>
+                <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
             </div>
 
             <div class="truong">
                 <label for="xac-nhan">Xác nhận mật khẩu</label>
                 <input type="password" id="xac-nhan" name="xac-nhan" autocomplete="new-password" aria-describedby="tb-xac-nhan" required>
-                <div class="tb" id="tb-xac-nhan"></div>
+                <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
             </div>
 
             <button type="submit">Đăng ký</button>
-            <p class="thong-bao-chung" id="thong-bao-chung"></p>
+            <p class="thong-bao-chung" id="thong-bao-chung" aria-live="polite"></p>
         </form>
     </main>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
