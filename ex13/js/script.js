@@ -7,42 +7,51 @@ const phutDonVi = document.getElementById("phut-don-vi");
 const giayChuc = document.getElementById("giay-chuc");
 const giayDonVi = document.getElementById("giay-don-vi");
 
-function doiHaiAnh(so, anhChuc, anhDonVi) {
+const ganAnhSo = (img, chuSo) => {
+    const duongDanMoi = `images/0${chuSo}.gif`;
+    if (img.getAttribute("src") !== duongDanMoi) {
+        img.src = duongDanMoi;
+        img.alt = String(chuSo);
+    }
+};
+
+const doiAnh = (so, anhChuc, anhDonVi) => {
     const hangChuc = Math.floor(so / 10);
     const hangDonVi = so % 10;
 
-    anhChuc.src = "images/0" + hangChuc + ".gif";
-    anhDonVi.src = "images/0" + hangDonVi + ".gif";
-}
+    ganAnhSo(anhChuc, hangChuc);
+    ganAnhSo(anhDonVi, hangDonVi);
+};
 
-function capNhat() {
+const capNhat = () => {
     const bayGio = new Date();
     const gio = bayGio.getHours();
     const phut = bayGio.getMinutes();
     const giay = bayGio.getSeconds();
 
-    doiHaiAnh(gio, gioChuc, gioDonVi);
-    doiHaiAnh(phut, phutChuc, phutDonVi);
-    doiHaiAnh(giay, giayChuc, giayDonVi);
+    doiAnh(gio, gioChuc, gioDonVi);
+    doiAnh(phut, phutChuc, phutDonVi);
+    doiAnh(giay, giayChuc, giayDonVi);
 
-    const thoiGian = [gio, phut, giay]
-        .map(so => String(so).padStart(2, "0"))
-        .join(":");
-    dongHo.setAttribute("aria-label", thoiGian);
+    const dinhDang = (so) => String(so).padStart(2, "0");
+    dongHo.setAttribute("aria-label", `${dinhDang(gio)}:${dinhDang(phut)}:${dinhDang(giay)}`);
 
     let cauChao;
     if (gio < 12) {
-        cauChao = "Chào buổi sáng";
+        cauChao = "Chào buổi sáng!";
     } else if (gio < 18) {
-        cauChao = "Chào buổi chiều";
+        cauChao = "Chào buổi chiều!";
     } else {
-        cauChao = "Chào buổi tối";
+        cauChao = "Chào buổi tối!";
     }
 
     if (loiChao.textContent !== cauChao) {
         loiChao.textContent = cauChao;
     }
-}
+};
 
 capNhat();
 setInterval(capNhat, 1000);
+setInterval(() => {
+    dongHo.classList.toggle("an-hai-cham");
+}, 500);
