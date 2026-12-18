@@ -1,3 +1,14 @@
+:root {
+    --color-red: #c62828;
+    --color-blue: #1565c0;
+    --color-border: #ccc;
+    --color-white: #fff;
+    --color-bg: #f5f7f6;
+    --color-btn: #496673;
+    --color-btn-hover: #38515d;
+    --color-error: #a52020;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -8,7 +19,7 @@ body {
     padding: 16px;
     display: grid;
     place-items: center;
-    background: #f5f7f6 url("Nen.gif") repeat;
+    background: var(--color-bg) url("Nen.gif") repeat;
     font-family: Georgia, "Times New Roman", serif;
 }
 
@@ -23,20 +34,21 @@ body {
 
 .to-lich {
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--color-border);
     border-radius: 6px;
-    background: #fff;
+    background: var(--color-white);
 }
 
 .nam {
-    color: #c62828;
+    color: var(--color-red);
     font-size: 14px;
     font-weight: bold;
     line-height: 16px;
 }
 
-.thang, .thu {
-    color: #1565c0;
+.thang,
+.thu {
+    color: var(--color-blue);
     font-size: 18px;
     font-weight: bold;
     line-height: 20px;
@@ -44,7 +56,7 @@ body {
 
 .ngay {
     margin-top: 4px;
-    color: #c62828;
+    color: var(--color-red);
     font-size: 52px;
     font-weight: bold;
     line-height: 1;
@@ -52,7 +64,7 @@ body {
 
 .chao {
     margin: 16px 0;
-    color: #c62828;
+    color: var(--color-red);
     font-size: 17px;
     font-style: italic;
 }
@@ -63,7 +75,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 14px;
-    border: 2px solid #1565c0;
+    border: 2px solid var(--color-blue);
     border-radius: 8px;
     font: 13px Arial, sans-serif;
 }
@@ -78,15 +90,17 @@ body {
 input {
     width: min(100%, 64px);
     padding: 3px 2px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--color-border);
     border-radius: 4px;
-    background: #fff;
+    background: var(--color-white);
     font: inherit;
     text-align: center;
     appearance: textfield;
+    margin: 0;
 }
 
-input::-webkit-inner-spin-button, input::-webkit-outer-spin-button {
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
     appearance: none;
     margin: 0;
 }
@@ -97,19 +111,19 @@ button {
     padding: 5px 10px;
     border: 0;
     border-radius: 4px;
-    background: #496673;
-    color: #fff;
-    font: inherit;
+    background: var(--color-btn);
+    color: var(--color-white);
+    line-height: 1.2;
     cursor: pointer;
 }
 
 button:hover {
-    background: #38515d;
+    background: var(--color-btn-hover);
 }
 
 #loi {
     margin: 8px 0 0;
-    color: #a52020;
+    color: var(--color-error);
     font: 14px Arial, sans-serif;
 }
 

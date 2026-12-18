@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (Lịch vạn niên).">
     <title>In lịch vạn niên</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -19,21 +20,21 @@
 
         <form id="form-lich">
             <label class="o-nhap">Ngày
-                <input id="nhap-ngay" type="number" min="1" max="31" step="1" required>
+                <input id="nhap-ngay" type="number" min="1" max="31" step="1" aria-describedby="loi" required>
             </label>
 
             <label class="o-nhap">Tháng
-                <input id="nhap-thang" type="number" min="1" max="12" step="1" required>
+                <input id="nhap-thang" type="number" min="1" max="12" step="1" aria-describedby="loi" required>
             </label>
 
             <label class="o-nhap">Năm
-                <input id="nhap-nam" type="number" min="1" max="9999" step="1" required>
+                <input id="nhap-nam" type="number" min="1" max="9999" step="1" aria-describedby="loi" required>
             </label>
 
-            <button type="submit">In<br>lịch</button>
+            <button type="submit">In lịch</button>
         </form>
         <p id="loi" role="alert"></p>
     </main>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
