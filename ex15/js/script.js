@@ -5,15 +5,15 @@ const dongKetQua = document.getElementById("ket-qua");
 let bieuThuc = "";
 let vuaTinh = false;
 
-function hienThiPhepTinh() {
+const hienThiPhepTinh = () => {
     dongPhepTinh.textContent = bieuThuc
         .replaceAll("*", " × ")
         .replaceAll("/", " ÷ ")
         .replaceAll("+", " + ")
         .replaceAll("-", " − ");
-}
+};
 
-function tinhGiaTri(chuoi) {
+const tinhGiaTri = (chuoi) => {
     const cacPhan = chuoi.match(
         /(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?|[+\-*/%()]/g
     ) || [];
@@ -24,16 +24,16 @@ function tinhGiaTri(chuoi) {
 
     let viTri = 0;
 
-    function nhanPhan(phan) {
+    const nhanPhan = (phan) => {
         if (cacPhan[viTri] !== phan) {
             return false;
         }
 
         viTri++;
         return true;
-    }
+    };
 
-    function docSoHoacNgoac() {
+    const docSoHoacNgoac = () => {
         let giaTri;
 
         if (nhanPhan("(")) {
@@ -58,9 +58,9 @@ function tinhGiaTri(chuoi) {
         }
 
         return giaTri;
-    }
+    };
 
-    function docSoCoDau() {
+    const docSoCoDau = () => {
         if (nhanPhan("-")) {
             return -docSoCoDau();
         }
@@ -70,9 +70,9 @@ function tinhGiaTri(chuoi) {
         }
 
         return docSoHoacNgoac();
-    }
+    };
 
-    function docNhanChia() {
+    const docNhanChia = () => {
         let giaTri = docSoCoDau();
 
         while (cacPhan[viTri] === "*" || cacPhan[viTri] === "/") {
@@ -91,9 +91,9 @@ function tinhGiaTri(chuoi) {
         }
 
         return giaTri;
-    }
+    };
 
-    function docCongTru() {
+    const docCongTru = () => {
         let giaTri = docNhanChia();
 
         while (cacPhan[viTri] === "+" || cacPhan[viTri] === "-") {
@@ -108,7 +108,7 @@ function tinhGiaTri(chuoi) {
         }
 
         return giaTri;
-    }
+    };
 
     const ketQua = docCongTru();
 
@@ -117,9 +117,9 @@ function tinhGiaTri(chuoi) {
     }
 
     return ketQua;
-}
+};
 
-function themNgoac() {
+const themNgoac = () => {
     const soNgoacMo = (bieuThuc.match(/\(/g) || []).length;
     const soNgoacDong = (bieuThuc.match(/\)/g) || []).length;
     const daCoToanHang = /[\d.%)]$/.test(bieuThuc);
@@ -131,17 +131,9 @@ function themNgoac() {
     } else {
         bieuThuc += "(";
     }
-}
+};
 
-banPhim.addEventListener("click", function (suKien) {
-    const nut = suKien.target.closest("button[data-phim]");
-
-    if (!nut) {
-        return;
-    }
-
-    const phim = nut.dataset.phim;
-
+const xuLyPhim = (phim) => {
     if (phim === "C") {
         bieuThuc = "";
         vuaTinh = false;
@@ -155,15 +147,15 @@ banPhim.addEventListener("click", function (suKien) {
             return;
         }
 
-        hienThiPhepTinh();
-
         try {
             const giaTri = tinhGiaTri(bieuThuc);
             bieuThuc = String(Number(giaTri.toPrecision(12)));
             dongKetQua.textContent = bieuThuc;
+            hienThiPhepTinh();
         } catch (loi) {
             dongKetQua.textContent = loi.message;
             bieuThuc = "";
+            hienThiPhepTinh();
         }
 
         vuaTinh = true;
@@ -186,4 +178,28 @@ banPhim.addEventListener("click", function (suKien) {
     }
 
     hienThiPhepTinh();
+};
+
+banPhim.addEventListener("click", (suKien) => {
+    const nut = suKien.target.closest("button[data-phim]");
+    if (!nut) {
+        return;
+    }
+
+    xuLyPhim(nut.dataset.phim);
+});
+
+document.addEventListener("keydown", (suKien) => {
+    const { key } = suKien;
+
+    if (/^[\d.+\-*/%]$/.test(key)) {
+        xuLyPhim(key);
+    } else if (key === "(" || key === ")") {
+        xuLyPhim("()");
+    } else if (key === "Enter" || key === "=") {
+        suKien.preventDefault();
+        xuLyPhim("=");
+    } else if (key === "Escape" || key === "c" || key === "C") {
+        xuLyPhim("C");
+    }
 });
