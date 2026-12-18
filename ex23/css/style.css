@@ -1,3 +1,16 @@
+:root {
+    --bg-body: #eef2f6;
+    --bg-card: #f8fafc;
+    --bg-tile: #e2e8f0;
+    --color-text: #0f172a;
+    --color-muted: #475569;
+    --color-white: #ffffff;
+    --overlay: rgba(0, 0, 0, 0.75);
+    --radius: 12px;
+    --speed: 0.4s;
+    --ease: ease;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -8,8 +21,8 @@ body {
     padding: 24px 16px;
     display: grid;
     place-items: center;
-    background: #eef2f6;
-    color: #0f172a;
+    background: var(--bg-body);
+    color: var(--color-text);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -17,7 +30,7 @@ body {
     width: min(100%, 1000px);
     padding: 24px;
     border-radius: 16px;
-    background: #f8fafc;
+    background: var(--bg-card);
     box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16);
 }
 
@@ -33,7 +46,7 @@ body {
 
 .tieu-de p {
     margin: 0;
-    color: #475569;
+    color: var(--color-muted);
     font-size: 14px;
 }
 
@@ -47,8 +60,8 @@ body {
     position: relative;
     margin: 0;
     overflow: hidden;
-    border-radius: 12px;
-    background: #e2e8f0;
+    border-radius: var(--radius);
+    background: var(--bg-tile);
     box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
 }
 
@@ -57,7 +70,7 @@ body {
     width: 100%;
     height: 180px;
     object-fit: cover;
-    transition: transform 0.4s ease;
+    transition: transform var(--speed) var(--ease);
 }
 
 .o-anh:hover img {
@@ -70,11 +83,11 @@ body {
     bottom: 0;
     left: 0;
     padding: 24px 12px 10px;
-    background: linear-gradient(to bottom, transparent, #000);
-    color: #fff;
+    background: linear-gradient(transparent, var(--overlay));
+    color: var(--color-white);
     font-size: 14px;
-    opacity: 0.78;
-    transition: opacity 0.4s ease;
+    opacity: 0.9;
+    transition: opacity var(--speed) var(--ease);
 }
 
 .o-anh:hover .lop-phu {
@@ -94,5 +107,16 @@ body {
 
     .luoi-anh {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh img,
+    .lop-phu {
+        transition: none;
+    }
+
+    .o-anh:hover img {
+        transform: none;
     }
 }
