@@ -1,17 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trang tin nhiều chuyên mục</title>
+    <meta name="description" content="Cổng thông tin chuyên mục Ai? Cái gì? Ở đâu? gồm Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực và Âm nhạc.">
+    <title>Ai? Cái gì? Ở đâu? — Cổng thông tin chuyên mục</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <div class="trang">
         <header class="dau-trang" id="top">Ai? Cái gì? Ở đâu? ...</header>
-        <nav class="sidebar">
+        <nav class="sidebar" aria-label="Danh mục chuyên mục">
             <h4>CHUYÊN MỤC</h4>
             <ul>
                 <li><a href="#tinh-yeu">Tình yêu và gia đình</a></li>
@@ -23,92 +22,108 @@
         </nav>
 
         <main class="noi-dung-chinh">
+            <section id="tinh-yeu">
+                <h3 class="tieu-de">Tình yêu và gia đình</h3>
 
-            <h3 class="tieu-de" id="tinh-yeu">Tình yêu và gia đình</h3>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Trầu cau</h4>
+                        <p>
+                            Tình yêu là gì? Là ta yêu một người mỗi ngày trong một năm.
+                            Mỗi năm trong một đời người...
+                        </p>
+                    </div>
+                    <img src="images/traucau.jpg" alt="Trầu cau" width="90" height="90">
+                </article>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Trầu cau</h4>
-                    <p>
-                        Tình yêu là gì? Là ta yêu một người mỗi ngày trong một năm.
-                        Mỗi năm trong một đời người...
-                    </p>
-                </div>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Xây dựng hạnh phúc gia đình qua những bữa cơm hằng ngày</h4>
+                        <p>
+                            Nói đến hạnh phúc gia đình chúng ta thường mô tả bằng những
+                            từ thật đẹp và được thể hiện qua những giá trị đạo đức đáng trân trọng...
+                        </p>
+                    </div>
+                    <img src="images/comtrua.jpg" alt="Bữa cơm gia đình" width="90" height="90">
+                    <p><a href="#top">Về đầu trang &gt;&gt;&gt;</a></p>
+                </article>
+            </section>
 
-                <img src="images/traucau.jpg" alt="Trầu cau">
-            </div>
+            <section id="suckhoe">
+                <h3 class="tieu-de">Sức khỏe</h3>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Xây dựng hạnh phúc gia đình qua những bữa cơm hằng ngày</h4>
-                    <p>
-                        Nói đến hạnh phúc gia đình chúng ta thường mô tả bằng những
-                        từ thật đẹp và được thể hiện qua những giá trị đạo đức đáng trân trọng...
-                    </p>
-                </div>
-                <img src="images/comtrua.jpg" alt="Bữa cơm gia đình">
-                <p><a href="#top">Về đầu trang >>></a></p>
-            </div>
-            
-            <h3 class="tieu-de" id="suckhoe">Sức khỏe</h3>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>10 lời khuyên trong dinh dưỡng</h4>
+                        <p>Cơ thể chúng ta cần nhiều chất dinh dưỡng từ nhiều nguồn lương thực khác nhau...</p>
+                    </div>
+                    <img src="images/Suc_khoe_03.jpg" alt="Rau củ quả" width="90" height="77">
+                </article>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>10 lời khuyên trong dinh dưỡng</h4>
-                    <p>Cơ thể chúng ta cần nhiều chất dinh dưỡng từ nhiều nguồn lương thực khác nhau...</p>
-                </div>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Làm sao để bỏ thuốc lá</h4>
+                        <p>Sức khoẻ của chính bạn. Không hút thuốc tức là giảm thiểu đáng kể rủi ro mắc các loại bệnh ung thư...</p>
+                    </div>
+                    <img src="images/nosmoke.jpg" alt="Không hút thuốc" width="90" height="90">
+                    <p><a href="#top">Về đầu trang &gt;&gt;&gt;</a></p>
+                </article>
+            </section>
 
-                <img src="images/Suc_khoe_03.jpg" alt="Rau củ quả">
-            </div>
+            <section id="du-lich">
+                <h3 class="tieu-de">Du lịch</h3>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Làm sao để bỏ thuốc lá</h4>
-                    <p>Sức khoẻ của chính bạn. Không hút thuốc tức là giảm thiểu đáng kể rủi ro mắc các loại bệnh ung thư...</p>
-                </div>
-                <img src="images/nosmoke.jpg" alt="Không hút thuốc">
-                <p><a href="#top">Về đầu trang >>></a></p>
-            </div>
-            <h3 class="tieu-de" id="am-thuc">Ẩm thực</h3>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Các tour mới nhất</h4>
+                        <p>
+                            Côn Minh – Đại Lý – Lệ Giang • Đến Macau xem casino • Về Cà Mau ăn tôm tít.
+                        </p>
+                    </div>
+                    <p><a href="#top">Về đầu trang &gt;&gt;&gt;</a></p>
+                </article>
+            </section>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Các món ăn dân dã</h4>
-                    <p>
-                        Các món ăn mới trong tuần • Chuyên mực dạy nấu ăn • Món ngon Hà Nội • Các món ăn dân dã ở miền Tây.
-                    </p>
-                </div>
+            <section id="am-thuc">
+                <h3 class="tieu-de">Ẩm thực</h3>
 
-                <img src="images/Am_thuc.jpg" alt="Ẩm thực">
-                <p><a href="#top">Về đầu trang >>></a></p>
-            </div>
-            <h3 class="tieu-de" id="am-nhac">Âm nhạc</h3>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Các món ăn dân dã</h4>
+                        <p>
+                            Các món ăn mới trong tuần • Chuyên mục dạy nấu ăn • Món ngon Hà Nội • Các món ăn dân dã ở miền Tây.
+                        </p>
+                    </div>
+                    <img src="images/Am_thuc.jpg" alt="Ẩm thực" width="120" height="120">
+                    <p><a href="#top">Về đầu trang &gt;&gt;&gt;</a></p>
+                </article>
+            </section>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Nhạc thiếu nhi</h4>
-                    <p>
-                        Nắng sân trường • Mẹ yêu không nào • Ba bà đi bán lợn con.
-                    </p>
-                </div>
+            <section id="am-nhac">
+                <h3 class="tieu-de">Âm nhạc</h3>
 
-                <img src="images/nhac_thieu_nhi.jpg" alt="Nhạc thiếu nhi">
-            </div>
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Nhạc thiếu nhi</h4>
+                        <p>
+                            Nắng sân trường • Mẹ yêu không nào • Ba bà đi bán lợn con.
+                        </p>
+                    </div>
+                    <img src="images/nhac_thieu_nhi.jpg" alt="Nhạc thiếu nhi" width="118" height="63">
+                </article>
 
-            <div class="bai-viet">
-                <div class="van-ban">
-                    <h4>Dân ca</h4>
-                    <p>
-                        Bèo dạt mây trôi • Mười thương • Lý cây bông.
-                    </p>
-                </div>
-                <img src="images/Nhac_dan_ca.jpg" alt="Dân ca">
-                <p><a href="#top">Về đầu trang >>></a></p>
-            </div>
-
+                <article class="bai-viet">
+                    <div class="van-ban">
+                        <h4>Dân ca</h4>
+                        <p>
+                            Bèo dạt mây trôi • Mười thương • Lý cây bông.
+                        </p>
+                    </div>
+                    <img src="images/Nhac_dan_ca.jpg" alt="Dân ca" width="82" height="82">
+                    <p><a href="#top">Về đầu trang &gt;&gt;&gt;</a></p>
+                </article>
+            </section>
         </main>
-
     </div>
-
 </body>
 </html>
