@@ -3,18 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hệ thống bài tập Lập trình Web với bố cục cổng thông tin 4 vùng bằng CSS Grid Areas.">
     <title>Hệ thống bài tập Lập trình Web</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="trang">
         <header class="banner">
-            <img src="images/LogoTT.gif" alt="Logo trung tâm">
+            <img src="images/LogoTT.gif" alt="Logo trung tâm" width="96" height="96">
             <h1>Hệ thống bài tập Lập trình Web</h1>
         </header>
-        <nav class="menu">
+        <nav class="menu" aria-label="Danh mục chính">
             <ul>
-                <li><a href="#html">Ngôn ngữ HTML</a></li>
+                <li><a href="#html" class="active">Ngôn ngữ HTML</a></li>
                 <li><a href="#javascript">Ngôn ngữ JavaScript</a></li>
                 <li><a href="#doi-tuong">Các đối tượng trong JavaScript</a></li>
                 <li><a href="#css">CSS và bố cục hiện đại</a></li>
@@ -25,7 +26,7 @@
             <section class="chu-de chu-de-mac-dinh" id="html">
                 <h2>Bài tập HTML cơ bản</h2>
 
-                <nav class="menu-con">
+                <nav class="menu-con" aria-label="Bài tập con">
                     <ul>
                         <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
                         <li><a href="#phan-tich-chuoi">Phân tích chuỗi</a></li>
@@ -80,10 +81,11 @@
             </section>
         </main>
 
-        <aside class="quang-cao">
-            <img src="images/Qcao01.gif" alt="Quảng cáo 1">
-            <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+        <aside class="quang-cao" aria-label="Quảng cáo">
+            <img src="images/Qcao01.gif" alt="Quảng cáo 1" width="130" height="180">
+            <img src="images/Qcao02.gif" alt="Quảng cáo 2" width="136" height="210">
         </aside>
     </div>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

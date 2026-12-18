@@ -1,3 +1,14 @@
+:root {
+    --bg-body: #f5f5f5;
+    --bg-page: #ffffff;
+    --color-text: #222222;
+    --color-primary: #c62828;
+    --color-primary-dark: #8e0000;
+    --bg-submenu: #ffe082;
+    --color-submenu: #332200;
+    --color-border: #e0e0e0;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,8 +16,8 @@
 body {
     margin: 0;
     padding: 16px;
-    background: #f5f5f5;
-    color: #222;
+    background: var(--bg-body);
+    color: var(--color-text);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
 }
@@ -18,8 +29,10 @@ body {
     display: grid;
     grid-template-columns: 200px minmax(0, 1fr) 160px;
     grid-template-rows: auto 1fr;
-    grid-template-areas: "banner banner banner" "menu   main   qc";
-    background: #fff;
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+    background: var(--bg-page);
 }
 
 .banner {
@@ -28,8 +41,8 @@ body {
     align-items: center;
     gap: 12px;
     padding: 14px 18px;
-    background: #c62828 url("../images/Nen_banner.jpg") center / cover no-repeat;
-    color: #fff;
+    background: var(--color-primary) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    color: var(--bg-page);
 }
 
 .banner img {
@@ -46,7 +59,7 @@ body {
 
 .menu {
     grid-area: menu;
-    background: linear-gradient(#c62828, #8e0000);
+    background: linear-gradient(var(--color-primary), var(--color-primary-dark));
 }
 
 .menu ul {
@@ -59,13 +72,15 @@ body {
     display: block;
     padding: 10px 14px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-    color: #fff;
+    color: var(--bg-page);
     text-decoration: none;
     font-size: 14px;
 }
 
-.menu a:hover, .menu a:focus-visible {
-    background: #8e0000;
+.menu a:hover,
+.menu a:focus-visible,
+.menu a.active {
+    background: var(--color-primary-dark);
     text-decoration: underline;
 }
 
@@ -76,7 +91,7 @@ body {
 
 .noi-dung h2 {
     margin: 0 0 10px;
-    color: #c62828;
+    color: var(--color-primary);
     font-size: 22px;
 }
 
@@ -84,7 +99,7 @@ body {
     margin-bottom: 12px;
     padding: 6px 10px;
     border-radius: 5px;
-    background: #ffe082;
+    background: var(--bg-submenu);
 }
 
 .menu-con ul {
@@ -92,22 +107,24 @@ body {
     flex-wrap: wrap;
     gap: 4px 22px;
     margin: 0;
-    padding-left: 18px;
+    padding-left: 0;
+    list-style: none;
 }
 
 .menu-con a {
-    color: #332200;
+    color: var(--color-submenu);
     text-decoration: none;
     font-size: 14px;
 }
 
-.menu-con a:hover, .menu-con a:focus-visible {
+.menu-con a:hover,
+.menu-con a:focus-visible {
     text-decoration: underline;
 }
 
 .khung-noi-dung {
     padding: 14px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid var(--color-border);
     font-size: 14px;
 }
 
@@ -135,15 +152,21 @@ body {
 }
 
 /* Hiển thị mục được chọn qua liên kết có href="#id". */
-.chu-de,.bai-tap {
+.chu-de,
+.bai-tap {
     display: none;
 }
 
-.chu-de-mac-dinh, .chu-de:target, .bai-tap:target {
+.chu-de-mac-dinh,
+.chu-de:target,
+.chu-de.hien-thi,
+.bai-tap:target,
+.bai-tap.hien-thi {
     display: block;
 }
 
-.noi-dung:has(.chu-de:target) .chu-de-mac-dinh:not(:target) {
+.noi-dung:has(.chu-de:target) .chu-de-mac-dinh:not(:target),
+.noi-dung.js-active .chu-de-mac-dinh:not(.hien-thi) {
     display: none;
 }
 
@@ -160,7 +183,11 @@ body {
         min-height: 0;
         grid-template-columns: 1fr;
         grid-template-rows: auto;
-        grid-template-areas: "banner" "menu" "main" "qc";
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
     }
 
     .quang-cao img {
