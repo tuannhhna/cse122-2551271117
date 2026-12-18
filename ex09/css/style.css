@@ -1,94 +1,128 @@
-body{
+:root {
+    --color-primary: #1565C0;
+    --color-primary-dark: #0d3f7a;
+    --color-badge-bg: #e3F0FF;
+    --color-border: #e3ebf5;
+    --color-white: #FFFFFF;
+}
+
+body {
+    margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #FFFFFF;
+    background-color: var(--color-white);
 }
-.the-cv{
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.cv-card {
     width: 860px;
+    max-width: 100%;
     border-radius: 12px;
     display: grid;
     grid-template-columns: 280px 1fr;
     overflow: hidden;
-    box-shadow: 0px 10px 20px rgba(0,0,0,0.4);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
     font-family: Arial, Helvetica, sans-serif;
-    
 }
-.cot-trai{
-    background: linear-gradient(180deg, #1565C0,#0d3f7a);
-    color: #FFFFFF;
-    padding: 20px 20px;
-    
+
+.cv-sidebar {
+    background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+    color: var(--color-white);
+    padding: 20px;
 }
-.avatar{
+
+.avatar {
     text-align: center;
-    width:110px;
+    width: 110px;
     height: 110px;
-    color: #1565C0;
-    background-color: #FFFFFF;
+    color: var(--color-primary);
+    background-color: var(--color-white);
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 40px;
     font-weight: bold;
-    margin: 0px auto;
+    margin: 0 auto;
 }
-.thong-tin1{
+
+.profile-header {
     text-align: center;
 }
-.thong-tin1 h2{
+
+.profile-header h2 {
     text-align: center;
     margin-bottom: 3px;
 }
-.thong-tin2{
+
+.contact-info {
     text-align: left;
     margin-top: 30px;
-    line-height: 0.5;
+    line-height: 1.4;
 }
-.cot-phai{
-    padding: 5px 25px;
-    padding-bottom: 50px;
+
+.contact-info p {
+    margin: 8px 0;
 }
-.cot-phai h3{
-    color: #1565C0;
+
+.cv-content {
+    padding: 5px 25px 50px;
+}
+
+.cv-content h3 {
+    color: var(--color-primary);
     padding-bottom: 5px;
-    border-bottom: 2px solid #e3ebf5;
+    border-bottom: 2px solid var(--color-border);
 }
-.ky-nang span{
-    background-color: #e3F0FF;
-    color:#0d3f7a;
+
+.skills-list span {
+    display: inline-block;
+    background-color: var(--color-badge-bg);
+    color: var(--color-primary-dark);
     border-radius: 20px;
     padding: 4px 10px;
     margin-right: 3px;
+    margin-bottom: 4px;
     font-size: 16px;
 }
-.lien-ket a {
-    color: #1565C0;
-    
+
+.social-links a {
+    color: var(--color-primary);
+    transition: opacity 0.2s ease;
+}
+
+.social-links a:hover {
+    opacity: 0.75;
+    text-decoration: underline;
 }
 
 @media screen and (max-width: 768px) {
     body {
         padding: 20px;
-        box-sizing: border-box; /* dùng để tính padding và border vào kích thước phần tử */
+        box-sizing: border-box;
     }
 
-    .the-cv {
+    .cv-card {
         width: 100%;
         grid-template-columns: 240px 1fr;
     }
 
-    .cot-trai {
+    .cv-sidebar {
         padding: 20px 15px;
     }
 
-    .cot-phai {
+    .cv-content {
         padding: 5px 20px 30px;
     }
 
-    .ky-nang span {
+    .skills-list span {
         font-size: 14px;
     }
 }
@@ -100,16 +134,16 @@ body{
         min-height: 100vh;
     }
 
-    .the-cv {
+    .cv-card {
         width: 100%;
         grid-template-columns: 1fr;
     }
 
-    .cot-trai {
+    .cv-sidebar {
         padding: 25px 20px;
     }
 
-    .cot-phai {
+    .cv-content {
         padding: 10px 20px 30px;
     }
 
@@ -119,13 +153,12 @@ body{
         font-size: 32px;
     }
 
-    .thong-tin2 {
+    .contact-info {
         margin-top: 20px;
         line-height: 1.5;
     }
 
-    .ky-nang span {
-        display: inline-block;
+    .skills-list span {
         margin-bottom: 8px;
         font-size: 13px;
     }
