@@ -1,3 +1,14 @@
+:root {
+    --bg-body: #0a0e14;
+    --bg-frame: #1c2226;
+    --bg-btn: #232b30;
+    --bg-btn-hover: #35424c;
+    --bg-btn-active: #0d6efd;
+    --color-white: #ffffff;
+    --color-glow: #facc15;
+    --color-black: #000000;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -8,8 +19,8 @@ body {
     padding: 24px 16px;
     display: grid;
     place-items: center;
-    background: #0a0e14;
-    color: #fff;
+    background: var(--bg-body);
+    color: var(--color-white);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -39,7 +50,7 @@ body {
     margin: 0 auto 18px;
     padding: 16px;
     border-radius: 12px;
-    background: #1c2226;
+    background: var(--bg-frame);
 }
 
 #anh-hoa {
@@ -47,7 +58,7 @@ body {
     width: 100%;
     height: auto;
     border-radius: 6px;
-    transition: filter 0.3s, transform 0.3s, opacity 0.3s, box-shadow 0.3s;
+    transition: filter 0.3s, transform 0.3s, opacity 0.3s, box-shadow 0.3s, mask-image 0.3s;
 }
 
 figcaption {
@@ -74,22 +85,22 @@ figcaption {
 .thanh-nut label {
     padding: 7px 12px;
     border-radius: 6px;
-    background: #232b30;
+    background: var(--bg-btn);
     font-size: 14px;
     cursor: pointer;
 }
 
 .thanh-nut label:hover {
-    background: #35424c;
+    background: var(--bg-btn-hover);
 }
 
 /* Tô xanh nhãn nằm ngay sau radio đang được chọn. */
 .thanh-nut input:checked + label {
-    background: #0d6efd;
+    background: var(--bg-btn-active);
 }
 
 .thanh-nut input:focus-visible + label {
-    outline: 2px solid #fff;
+    outline: 2px solid var(--color-white);
     outline-offset: 2px;
 }
 
@@ -115,7 +126,7 @@ figcaption {
 }
 
 .bai-lam:has(#glow:checked) #anh-hoa {
-    filter: drop-shadow(0 0 9px #facc15);
+    filter: drop-shadow(0 0 9px var(--color-glow));
 }
 
 .bai-lam:has(#shadow:checked) #anh-hoa {
@@ -123,7 +134,7 @@ figcaption {
 }
 
 .bai-lam:has(#bold-shadow:checked) #anh-hoa {
-    box-shadow: 8px 9px 0 #000;
+    box-shadow: 8px 9px 0 var(--color-black);
 }
 
 .bai-lam:has(#drop-shadow:checked) #anh-hoa {
@@ -144,4 +155,19 @@ figcaption {
 
 .bai-lam:has(#alpha:checked) #anh-hoa {
     opacity: 0.4;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .khung-anh {
+        padding: 12px;
+    }
+
+    .thanh-nut label {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
 }

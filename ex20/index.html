@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hiệu ứng ảnh</title>
+    <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh tương tác sử dụng CSS3 Filter và SVG Filter.">
+    <title>Phòng thí nghiệm hiệu ứng ảnh</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!-- Bộ lọc SVG dùng cho hiệu ứng Wave. -->
-    <svg class="bo-loc-svg" width="0" height="0">
+    <svg class="bo-loc-svg" width="0" height="0" aria-hidden="true">
         <defs>
             <filter id="song" x="-15%" y="-15%" width="130%" height="130%">
                 <feTurbulence type="fractalNoise" baseFrequency="0.015 0.045" numOctaves="2" seed="4" result="nhieu"/>
@@ -19,7 +20,7 @@
 
     <main class="bai-lam">
         <figure class="khung-anh">
-            <img id="anh-hoa" src="images/hoahong.gif" alt="Hoa hồng">
+            <img id="anh-hoa" src="images/hoahong.gif" alt="Hoa hồng" width="400" height="400">
             <figcaption>Special For You</figcaption>
         </figure>
 
