@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm (To-do List) bằng JavaScript.">
     <title>Danh sách việc cần làm</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,10 +16,11 @@
             </header>
 
             <form class="thanh-nhap" id="thanh-nhap">
+                <label for="viec-moi" class="sr-only">Tên công việc mới</label>
                 <input
                     type="text"
                     id="viec-moi"
-                    aria-label="Tên công việc mới"
+                    name="viec-moi"
                     placeholder="Hoàn thành bài tập Lập trình Web"
                     required
                 >
@@ -40,6 +42,6 @@
             <button type="button" class="nut-xoa">Xoá</button>
         </li>
     </template>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
