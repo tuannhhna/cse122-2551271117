@@ -1,3 +1,12 @@
+:root {
+    --bg-body: #ffffff;
+    --color-text: #222222;
+    --color-title: #c9a227;
+    --color-title-highlight: #fff4bd;
+    --color-border: #e07b00;
+    --color-strong: #c62828;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -5,8 +14,8 @@
 body {
     margin: 0;
     padding: 24px 16px;
-    background: #fff;
-    color: #222;
+    background: var(--bg-body);
+    color: var(--color-text);
     font-family: Georgia, "Times New Roman", serif;
     min-height: 100vh;
     display: grid;
@@ -33,16 +42,16 @@ body {
 
 h1 {
     margin: 0 0 12px;
-    color: #c9a227;
+    color: var(--color-title);
     font-size: 28px;
     text-shadow:
-        1px 1px 0 #fff4bd,
+        1px 1px 0 var(--color-title-highlight),
         2px 3px 4px rgba(95, 69, 18, 0.35);
 }
 
 .khung-noi-dung {
     padding: 16px;
-    border: 2px dashed #e07b00;
+    border: 2px dashed var(--color-border);
     border-radius: 8px;
     line-height: 1.65;
 }
@@ -56,7 +65,7 @@ h1 {
 }
 
 .khung-noi-dung strong {
-    color: #b91c1c;
+    color: var(--color-strong);
 }
 
 @media (max-width: 640px) {
