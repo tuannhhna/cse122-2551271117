@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables và JavaScript.">
     <title>Chế độ Tối / Sáng</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,8 +13,8 @@
             <h1>Chế độ Tối / Sáng</h1>
             <label class="cong-gat">
                 <span class="an-truc-quan">Bật chế độ tối</span>
-                <input class="an-truc-quan" type="checkbox" id="doi-che-do">
-                <span class="thanh-gat"></span>
+                <input class="an-truc-quan" type="checkbox" id="doi-che-do" role="switch" aria-checked="false">
+                <span class="thanh-gat" aria-hidden="true"></span>
             </label>
         </header>
         <section class="the">
@@ -32,9 +33,9 @@
         </section>
 
         <footer>
-            <p id="trang-thai">Đây là giao diện ở chế độ Sáng.</p>
+            <p id="trang-thai" aria-live="polite">Đây là giao diện ở chế độ Sáng.</p>
         </footer>
     </main>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

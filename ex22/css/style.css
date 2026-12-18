@@ -111,7 +111,8 @@ body {
     font-size: 17px;
 }
 
-.the p, footer p {
+.the p,
+footer p {
     margin: 0;
 }
 
@@ -119,7 +120,24 @@ footer {
     font-size: 14px;
 }
 
-body,b.thanh-dau h1, .the, .the h2, .thanh-gat {
-    transition: background-color 0.25s ease, color 0.25s ease,
-                border-color 0.25s ease;
+body,
+.thanh-dau h1,
+.the,
+.the h2,
+.thanh-gat {
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+
+    .the {
+        padding: 12px 14px;
+    }
 }
