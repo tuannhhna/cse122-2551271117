@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bảng giá dịch vụ 3 gói khoá học chuyên nghiệp: Starter, Pro và Team.">
     <title>Bảng giá khoá học</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="pricing">
+    <main class="pricing" aria-labelledby="pricing-title">
         <header class="pricing-header">
-            <h1>Bảng giá khoá học</h1>
+            <h1 id="pricing-title">Bảng giá khoá học</h1>
             <p>Chọn gói phù hợp với nhu cầu học tập của bạn.</p>
         </header>
 
         <div class="plans">
-            <article class="plan">
+            <article class="plan" aria-labelledby="plan-starter">
                 <span class="badge">Cơ bản</span>
-                <h2>Starter</h2>
+                <h2 id="plan-starter">Starter</h2>
 
                 <p class="price">0 <span>đ</span></p>
 
@@ -26,12 +27,12 @@
                     <li>Hỗ trợ qua email</li>
                 </ul>
 
-                <button type="button" class="plan-button">Bắt đầu</button>
+                <button type="button" class="plan-button" aria-label="Bắt đầu với gói Starter">Bắt đầu</button>
             </article>
 
-            <article class="plan hot">
+            <article class="plan hot" aria-labelledby="plan-pro">
                 <span class="badge">Phổ biến nhất</span>
-                <h2>Pro</h2>
+                <h2 id="plan-pro">Pro</h2>
 
                 <p class="price">499 <span>k/tháng</span></p>
 
@@ -42,12 +43,12 @@
                     <li>Hỗ trợ 1-1</li>
                 </ul>
 
-                <button type="button" class="plan-button">Đăng ký ngay</button>
+                <button type="button" class="plan-button" aria-label="Đăng ký ngay gói Pro">Đăng ký ngay</button>
             </article>
 
-            <article class="plan">
+            <article class="plan" aria-labelledby="plan-team">
                 <span class="badge">Nâng cao</span>
-                <h2>Team</h2>
+                <h2 id="plan-team">Team</h2>
 
                 <p class="price">1.2 <span>tr/tháng</span></p>
 
@@ -57,7 +58,7 @@
                     <li>Mentor riêng</li>
                 </ul>
 
-                <button type="button" class="plan-button">Liên hệ</button>
+                <button type="button" class="plan-button" aria-label="Liên hệ gói Team">Liên hệ</button>
             </article>
         </div>
     </main>
