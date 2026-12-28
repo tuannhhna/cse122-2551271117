@@ -1,0 +1,37 @@
+/* Bài 26: Form đăng ký Câu lạc bộ Lập trình Web với Bootstrap 6 */
+
+:root {
+  --club-card-max-width: 720px;
+}
+
+.club-card {
+  max-width: var(--club-card-max-width);
+}
+
+select.form-control {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+select.form-control::picker-icon {
+  display: none;
+}
+
+.skill-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-legend {
+  font-size: 1rem;
+  float: none;
+  width: auto;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 575.98px) {
+  .club-card .card-body {
+    padding: 1.25rem;
+  }
+}
