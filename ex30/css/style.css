@@ -1,0 +1,41 @@
+/* Bài 30: Bảng điều khiển quản trị Admin Dashboard với Bootstrap 6 */
+
+:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+}
+
+.progress {
+  --bs-progress-height: var(--progress-height);
+}
+
+.stat-bar-students {
+  width: 80%;
+}
+
+.stat-bar-submitted {
+  width: 75%;
+}
+
+.stat-bar-pending {
+  width: 25%;
+}
+
+.stat-bar-average {
+  width: 78%;
+}
+
+.chapter-card-title {
+  font-size: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
