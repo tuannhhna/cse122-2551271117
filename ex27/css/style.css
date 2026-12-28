@@ -1,0 +1,16 @@
+/* Bài 27: Trang sản phẩm du lịch với Bootstrap 6 Card, Dialog & Accordion */
+
+:root {
+  --card-image-height: 175px;
+}
+
+.card-img-top {
+  height: var(--card-image-height);
+  object-fit: cover;
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --card-image-height: 200px;
+  }
+}
