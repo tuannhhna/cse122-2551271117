@@ -2,8 +2,8 @@
 
 ## Giới thiệu (Description)
 
-Repository lưu trữ toàn bộ **24 bài tập thực hành** (`ex01` – `ex24`) của học phần **CSE122 – Lập trình Web** (Trường Đại học Thủy lợi – TLU).  
-Các bài tập bao quát kiến thức từ nền tảng **HTML5 ngữ nghĩa**, **CSS3 hiện đại** (Flexbox, CSS Grid, CSS Variables, Responsive Design, Filter & Animation) đến **JavaScript ES6+** (DOM, Events, Timer, Form Validation, Calculator Parser).
+Repository lưu trữ toàn bộ **30 bài tập thực hành** (`ex01` – `ex30`) của học phần **CSE122 – Lập trình Web** (Trường Đại học Thủy lợi – TLU).  
+Các bài tập bao quát kiến thức từ nền tảng **HTML5 ngữ nghĩa**, **JavaScript ES6+** (DOM, Events, Timer, Form Validation, Calculator Parser), **CSS3 hiện đại** (Flexbox, CSS Grid, CSS Variables, Responsive Design, Filter & Animation) đến **Bootstrap 6** (Navbar & Drawer, Grid 12 cột, Form Validation, Card, Dialog, Accordion, Carousel, Tabs, Table & Pagination, Admin Dashboard).
 
 ---
 
@@ -35,6 +35,12 @@ Các bài tập bao quát kiến thức từ nền tảng **HTML5 ngữ nghĩa**
 | `ex22` | Chuyển đổi giao diện Sáng / Tối | CSS Custom Properties (`:root`), toggle switch `role="switch"`, transition mượt |
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Hover `scale(1.12)`, gradient overlay, `prefers-reduced-motion` |
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Grid 3 cột, card nổi bật (`translateY`), ARIA accessibility |
+| `ex25` | Trang du lịch với Navbar & Grid | Bootstrap 6 Navbar, Drawer responsive, Grid 12 cột (`md:col-4`), Card |
+| `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap | Bootstrap 6 Form Grid, `data-bs-validate`, radio/check, JS xử lý kết quả |
+| `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | Bootstrap 6 Card Grid, native `<dialog>` động, `<details>` Accordion |
+| `ex28` | Trình chiếu ảnh Carousel & Tabs | Bootstrap 6 `carousel-overlay`, caption overlay, `nav-pills` & `tab-content` |
+| `ex29` | Bảng dữ liệu sinh viên & Phân trang | Bootstrap 6 `table-responsive`, `data-bs-theme="dark"`, Badge, Pagination |
+| `ex30` | Bảng điều khiển quản trị Admin Dashboard | Bootstrap 6 Sidebar, KPI Cards, Progress Bar, List Group tiến độ chương |
 
 ---
 
@@ -58,7 +64,7 @@ cse122-2551271117/
 │   ├── css/style.css
 │   └── js/script.js
 ├── ...
-└── ex24/
+└── ex30/
     ├── index.html
     └── css/
         └── style.css
@@ -68,9 +74,10 @@ cse122-2551271117/
 
 ## Công nghệ sử dụng (Technologies)
 
-- **HTML5**: Cấu trúc ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<figure>`, `<template>`), chuẩn SEO và Accessibility (`lang="vi"`, `alt`, `aria-*`).
+- **HTML5**: Cấu trúc ngữ nghĩa (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<figure>`, `<template>`, `<dialog>`, `<details>`), chuẩn SEO và Accessibility (`lang="vi"`, `alt`, `aria-*`).
 - **CSS3**: CSS Custom Properties (`:root`), Flexbox, CSS Grid, Media Queries (Responsive), `transition`, `transform`, `filter`, SVG Filter.
 - **JavaScript (ES6+)**: `const`/`let`, Arrow Functions, Template Literals, DOM Manipulation, Event Delegation, `Date` API, `setInterval`.
+- **Bootstrap 6 (`6.0.0-alpha.2`)**: Grid responsive (`sm:`, `md:`, `lg:`), Navbar & Drawer, Form Validation (`data-bs-validate`), Dialog, Accordion, Carousel, Tabs, Table, Pagination, Theme utilities.
 
 ---
 
@@ -85,7 +92,7 @@ cd cse122-2551271117
 
 ### 2. Chạy bài tập
 
-- **Cách 1 (Mở trực tiếp):** Mở tệp `ex01/index.html` (đến `ex24/index.html`) trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox).
+- **Cách 1 (Mở trực tiếp):** Mở tệp `ex01/index.html` (đến `ex30/index.html`) trực tiếp bằng trình duyệt web (Chrome, Edge, Firefox).
 - **Cách 2 (Chạy bằng Local Server):**
 
 ```bash
