@@ -1,0 +1,26 @@
+/* Bài 28: Trình chiếu ảnh Carousel & Tabs với Bootstrap 6 */
+
+:root {
+  --carousel-max-width: 900px;
+  --carousel-image-height: 360px;
+  --carousel-caption-offset: 2.85rem;
+}
+
+.gallery-carousel {
+  max-width: var(--carousel-max-width);
+}
+
+.carousel-slide-img {
+  height: var(--carousel-image-height);
+  object-fit: cover;
+}
+
+.carousel-caption-box {
+  margin-bottom: var(--carousel-caption-offset);
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --carousel-image-height: 240px;
+  }
+}
